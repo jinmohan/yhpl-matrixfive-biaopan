@@ -1,0 +1,23 @@
+{
+  "item": {
+    "name": "樱花飘落动态表盘",
+    "description": "Wallpaper Engine-樱花飘落动态壁纸",
+    "preview": [
+      "P1.png"
+    ],
+    "icon": "logo.png",
+    "source_url": "https://github.com/jinmohan/yhpl-matrixfive-biaopan",
+    "author": [
+      {
+        "name": "MatrixFive",
+        "author_url": "https://matrixfive.online/"
+      }
+    ]
+  },
+  "downloads": {
+    "n66": {
+      "version": "1.0.0",
+      "file_name": "n66mi9yhpl.bin"
+    }
+  }
+}
